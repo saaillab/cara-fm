@@ -110,9 +110,9 @@ Community benchmarks such as **Masakhane** (`52` African languages) and the **Af
 - **Empirical Benchmarking & Corpus Priorities:** Systematic resource-constrained evaluation of open language backbones (`LLaMA-2`), multilingual encoders (`mT5`, `XLM-R`, `BLOOM`), and compact vision models (`ViT`, CNNs), supported by a proposed `20+`-language East African Agricultural Language Corpus, indigenous-crop imagery, and multimodal speech-text-image datasets.
 - **Field Trials:** Multi-zone randomized pilot evaluations across Kenya, Ethiopia, Uganda, Tanzania, and Rwanda run jointly with national agricultural research institutes and farmer cooperatives.
 - **Proactive Risk Controls:**
-  - *Technical risks* (marginalized-group bias, field shift collapse, loss of traditional cues) -> regular per-class bias auditing (pair with [`saaillab/dgs-bench`](https://github.com/saaillab/dgs-bench)) and continuous local calibration.
-  - *Social risks* (knowledge appropriation / digital colonialism, cultural friction, elite capture) -> participatory cooperative charters, access controls, and gradual rollout.
-  - *Economic risks* (unaffordable recurring fees, farmer value extraction) -> diversified public-cooperative funding and transparent benefit-sharing agreements.
+  - *Technical risks* (marginalized-group bias, field shift collapse, loss of traditional cues): regular per-class bias auditing (pair with [`saaillab/dgs-bench`](https://github.com/saaillab/dgs-bench)) and continuous local calibration.
+  - *Social risks* (knowledge appropriation / digital colonialism, cultural friction, elite concentration): participatory cooperative charters, access controls, and gradual rollout.
+  - *Economic risks* (unaffordable recurring fees, farmer value extraction): diversified public-cooperative funding and transparent benefit-sharing agreements.
 
 ---
 
