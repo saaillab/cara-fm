@@ -13,7 +13,7 @@ Paper (PMLR Vol. 302): [proceedings.mlr.press/v302/nyalala26a.html](https://proc
 
 ## Overview
 
-Agriculture sustains roughly `175 million` people across Kenya, Tanzania, Uganda, Rwanda, and Ethiopia, contributing `25%` to `35%` of regional GDP and employing `65%` to `75%` of the workforce, yet yields remain at `30%` to `40%` of potential partly because farmers lack timely, locally grounded advisory tools in languages they speak. Published in *Proceedings of Machine Learning Research (PMLR Vol. 302, pp. 1-11, 2026)* and honored with the **Best Poster Award (Publication & Dataset Category)** at Deep Learning Indaba 2025, **CARA-FM** establishes a theoretical blueprint, governance model, and operationalized nine-index evaluation framework for building agricultural foundation models suited to East African infrastructure and cultural realities.
+Agriculture sustains roughly `175 million` people across Kenya, Tanzania, Uganda, Rwanda, and Ethiopia, contributing `25%` to `35%` of regional GDP and accounting for `65%` to `75%` of the workforce, yet yields remain at `30%` to `40%` of potential partly because farmers lack timely, locally grounded advisory tools in languages they speak. Published in *Proceedings of Machine Learning Research (PMLR Vol. 302, pp. 1-11, 2026)* and honored with the **Best Poster Award (Publication & Dataset Category)** at Deep Learning Indaba 2025, **CARA-FM** establishes a theoretical blueprint, governance model, and operationalized nine-index evaluation framework for building agricultural foundation models suited to East African infrastructure and cultural realities.
 
 <p align="center">
   <img src="assets/cara_fm_framework.svg" alt="CARA-FM Four-Pillar Framework" width="600" />
